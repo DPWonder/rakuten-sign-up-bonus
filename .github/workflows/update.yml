@@ -1,0 +1,21 @@
+# Takes the day's reading after the site's own morning reading. Two tries a day; the second does nothing when the first has worked.
+name: Daily update
+on:
+  schedule:
+    - cron: "50 13 * * *"
+    - cron: "50 19 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 update.py
+          git config user.name "worth-the-fee-data"
+          git config user.email "team@itsworththefee.com"
+          git add rakuten-new-member-bonus.csv README.md
+          git commit -q -m "Reading of $(tail -1 rakuten-new-member-bonus.csv | cut -d, -f1)" || { echo "Nothing new."; exit 0; }
+          git push -q
