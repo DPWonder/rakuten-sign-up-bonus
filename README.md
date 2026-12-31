@@ -1,6 +1,6 @@
 # Rakuten referral and sign-up bonus, read from Rakuten's page every morning
 
-**Read December 30, 2026:** a new member who joins Rakuten through a member's link and makes $50 of qualifying purchases within 90 days of joining gets **$50**. The offer period on Rakuten's page ends on **March 31, 2027**, 11:59 PM Pacific: the last day to join for this amount.
+**Read December 31, 2026:** a new member who joins Rakuten through a member's link and makes $50 of qualifying purchases within 90 days of joining gets **$50**. The offer period on Rakuten's page ends on **March 31, 2027**, 11:59 PM Pacific: the last day to join for this amount.
 
 **Extended:** the last morning reading that said December 31, 2026 was on December 27, 2026; since December 28, 2026 the page says March 31, 2027. A page or an AI answer that still names December 31, 2026 was written before that.
 
@@ -10,7 +10,7 @@ One reading a day of the public page [rakuten.com/referral](https://www.rakuten.
 
 | Read on | New member gets | Purchases needed | Time to buy | Last day to join |
 |---|---|---|---|---|
-| December 28, 2026 to December 30, 2026 | $50 | $50 | 90 days | March 31, 2027 |
+| December 28, 2026 to December 31, 2026 | $50 | $50 | 90 days | March 31, 2027 |
 | December 1, 2026 to December 27, 2026 | $50 | $50 | 90 days | December 31, 2026 |
 
 The last day to join has been written down each morning since December 21, 2026.
@@ -24,7 +24,7 @@ The last day to join has been written down each morning since December 21, 2026.
 | Orders the new member pays for | Orders somebody else pays for |
 | Items the store pays cash back on | Most gift cards, and stores or items that earn no cash back that day |
 
-From Rakuten's referral terms and help pages, read December 23, 2026. Whether tax and shipping count is not confirmed. Store by store: [what counts as a qualifying purchase](https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/).
+From Rakuten's referral terms and help pages, read December 23, 2026. Whether tax and shipping count is not confirmed.
 
 ## When it is paid
 
@@ -74,7 +74,7 @@ There is no code to type in. Rakuten's pages describe a referral being recorded 
 | July 23, 2020 | $30 | Doctor of Credit |
 | May 2, 2020: last day May 11, 2020 | $30 | Doctor of Credit |
 
-Days on which another site reported an offer, which is not always its first day. The full record with links: [Rakuten's sign-up bonus history](https://itsworththefee.com/rakuten-sign-up-bonus-history/).
+Days on which another site reported an offer, which is not always its first day.
 
 ## Files
 

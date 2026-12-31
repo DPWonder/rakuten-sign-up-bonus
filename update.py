@@ -85,7 +85,7 @@ The last day to join has been written down each morning since December 21, 2026.
 | Orders the new member pays for | Orders somebody else pays for |
 | Items the store pays cash back on | Most gift cards, and stores or items that earn no cash back that day |
 
-From Rakuten's referral terms and help pages, read December 23, 2026. Whether tax and shipping count is not confirmed. Store by store: [what counts as a qualifying purchase](https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/).
+From Rakuten's referral terms and help pages, read December 23, 2026. Whether tax and shipping count is not confirmed.
 
 ## When it is paid
 
@@ -110,7 +110,7 @@ There is no code to type in. Rakuten's pages describe a referral being recorded 
 |---|---|---|
 {past}
 
-Days on which another site reported an offer, which is not always its first day. The full record with links: [Rakuten's sign-up bonus history](https://itsworththefee.com/rakuten-sign-up-bonus-history/).
+Days on which another site reported an offer, which is not always its first day.
 
 ## Files
 
