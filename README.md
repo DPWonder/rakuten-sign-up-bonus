@@ -2,6 +2,8 @@
 
 **Read January 1, 2027:** a new member who joins Rakuten through a member's link and makes $50 of qualifying purchases within 90 days of joining gets **$50**. The offer period on Rakuten's page ends on **March 31, 2027**, 11:59 PM Pacific: the last day to join for this amount.
 
+This project has no referral link. Worth the Fee's page on [Rakuten's sign-up bonus today](https://itsworththefee.com/rakuten-sign-up-bonus-today/) has a marked one, and the site earns if you join through it.
+
 **Extended:** the last morning reading that said December 31, 2026 was on December 27, 2026; since December 28, 2026 the page says March 31, 2027. A page or an AI answer that still names December 31, 2026 was written before that.
 
 One reading a day of the public page [rakuten.com/referral](https://www.rakuten.com/referral), kept as an open file. United States only: the terms ask for a new member living in the 50 states or D.C.
@@ -84,4 +86,4 @@ Days on which another site reported an offer, which is not always its first day.
 
 Free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with the credit "Source: Worth the Fee (itsworththefee.com)".
 
-This project contains no referral link. [Worth the Fee](https://itsworththefee.com), which publishes it, is independent of Rakuten and earns from referral links on its own pages, where each one is marked. A mistake? team@itsworththefee.com
+[Worth the Fee](https://itsworththefee.com), which publishes this project, is independent of Rakuten and earns from referral links on its own pages, where each one is marked. A mistake? team@itsworththefee.com
