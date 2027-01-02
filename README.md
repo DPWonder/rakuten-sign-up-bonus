@@ -1,6 +1,6 @@
 # Rakuten referral and sign-up bonus, read from Rakuten's page every morning
 
-**Read January 1, 2027:** a new member who joins Rakuten through a member's link and makes $50 of qualifying purchases within 90 days of joining gets **$50**. The offer period on Rakuten's page ends on **March 31, 2027**, 11:59 PM Pacific: the last day to join for this amount.
+**Read January 2, 2027:** a new member who joins Rakuten through a member's link and makes $50 of qualifying purchases within 90 days of joining gets **$50**. The offer period on Rakuten's page ends on **March 31, 2027**, 11:59 PM Pacific: the last day to join for this amount.
 
 This project has no referral link. Worth the Fee's page on [Rakuten's sign-up bonus today](https://itsworththefee.com/rakuten-sign-up-bonus-today/) has a marked one, and the site earns if you join through it.
 
@@ -12,7 +12,7 @@ One reading a day of the public page [rakuten.com/referral](https://www.rakuten.
 
 | Read on | New member gets | Purchases needed | Time to buy | Last day to join |
 |---|---|---|---|---|
-| December 28, 2026 to January 1, 2027 | $50 | $50 | 90 days | March 31, 2027 |
+| December 28, 2026 to January 2, 2027 | $50 | $50 | 90 days | March 31, 2027 |
 | December 1, 2026 to December 27, 2026 | $50 | $50 | 90 days | December 31, 2026 |
 
 The last day to join has been written down each morning since December 21, 2026.
